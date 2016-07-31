@@ -1,6 +1,6 @@
 # Chatting using Discord
 
-Chatting about this Repository can be done on our Discord: [https://discord.gg/VsVrjgr](https://discord.gg/VsVrjgr)
+Chatting about this Repository can be done on our Discord: [https://discord.gg/VXKxNFr](https://discord.gg/VXKxNFr)
 
 Please keep your conversations in the designated channels.
 
