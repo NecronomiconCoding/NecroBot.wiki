@@ -8,3 +8,4 @@ List of user-submitted GPX files to be used with Necro-bot as well as common far
 
 ## Configs
 #### [8787 High-Level Config](http://pastebin.com/5m5dwNbY)
+#### [Chinese NecroBot](https://kejun.tk/pmgobot/)
