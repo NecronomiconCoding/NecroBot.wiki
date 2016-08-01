@@ -71,6 +71,9 @@ When NecroBot determines how many Pokemon to transfer due to duplicates, it will
 
 For example, if the account has 5 Pidgeys (12 candies to evolve) and 24 candies, NecroBot will keep the top two Pidgeys and transfer the rest.
 
+### EvolveKeptPokemonsAtStorageUsagePercentage (value)
+The setting 'EvolveKeptPokemonsAtStorageUsagePercentage' determines how much of the pokemon storage should be full before evolution starts.
+
 ##Upgrading
 ### Executes based on the [scheduled interval](#scheduled-intervals)
 #### AutomaticallyLevelUpPokemon (Value)
