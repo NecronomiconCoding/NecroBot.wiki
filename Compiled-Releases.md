@@ -20,15 +20,16 @@ Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/C
  * For PTC logins, use `PTCUsername` and `PTCPassword`. Make sure to keep the quotations " " in front and at the end.
 
 ````
-For Google   auth.json
-{
-  "AuthType": "google",
-  "GoogleUsername": "youremail@gmail.com",
-  "GooglePassword": "yourgooglepassword",
-  "GoogleRefreshToken": null,
-  "PtcUsername": null,
-  "PtcPassword": null
-}
+For Google
+ auth.json
+ {
+   "AuthType": "google",
+   "GoogleUsername": "youremail@gmail.com",
+   "GooglePassword": "yourgooglepassword",
+   "GoogleRefreshToken": null,
+   "PtcUsername": null,
+   "PtcPassword": null
+ }
 ```
 
 ```
