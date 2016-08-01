@@ -25,7 +25,7 @@ With this setup, Necrobot will rely on a seperate location feeder service instea
 
     ```JSON 
   "ServerChannels": [
-    "90_plus_iv",
+    "plus_90_iv",
     "100_iv",
     "sniping",
   ],
