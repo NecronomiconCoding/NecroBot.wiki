@@ -17,7 +17,7 @@ Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/C
 6. Enter your username and password with quotes around them. You can find an example below.
  * For Google logins, use `GoogleUsername` and `GooglePassword`.
    - If the Google login uses 2-factor authentication, you will be prompted when Necrobot attempts to login.
- * For PTC logins, use `PTCUsername` and `PTCPassword`.
+ * For PTC logins, use `PTCUsername` and `PTCPassword`. Make sure to keep the quotations " " in front and at the end.
 
      ```JSON
 {
