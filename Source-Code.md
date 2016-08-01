@@ -41,12 +41,12 @@ Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkI
 
      ```JSON
 {
-   "AuthType": "google",
-   "GoogleUsername": "youremail@gmail.com",
-   "GooglePassword": "yourgooglepassword",
+   "AuthType": "ptc",
+   "GoogleUsername": null,
+   "GooglePassword": null,
    "GoogleRefreshToken": null,
-   "PtcUsername": null,
-   "PtcPassword": null
+   "PtcUsername": "yourptcusername",
+   "PtcPassword": "yourptcpassword"
  }
 ```
 
