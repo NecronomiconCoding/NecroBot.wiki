@@ -321,10 +321,10 @@ Set to `ptc` for Pokemon Trainer Club
 Depreciated value not used anymore.
 
 #### GoogleUsername (Value)
-Google account username used when `AuthType` is set to `google`
+Google account username used when `AuthType` is set to `google`, username must be between quotes.
 
 #### GooglePassword
-Google account password used when `AuthType` is set to `google`
+Google account password used when `AuthType` is set to `google`, password must be between quotes.
 
 #### PtcUsername (Value)
 Pokemon Trainer Club username used when `AuthType` is set to `ptc`
