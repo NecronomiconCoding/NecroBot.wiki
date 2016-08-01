@@ -2,15 +2,14 @@
 
 ## Team members
 
-| Project leader | API Developer | Administrator | Moderator | Lead Developer | Developer | Helper | 
-|---|---|---|---|---|---|---|
-|Necronomicon|Ferox|Xivia|Aiksu|hnl|DurtyFree||
-|    |    |    |Aroc|yamashi|Obnoxious Smile|Alefz|
-|    |    |    |Daylend|    |PocketMobster|Billy|
-|    |    |    |Denuvo|    |UntilSunrise|Citrusbomb|
-|    |    |    |Hidend|    |Valmere|DoubleBlanks| 
-|    |    |    |Pokemonster|    |    |mew| 
-|    |    |    |Potti|    |    |nSr|
-|    |    |    |WelshY|    |    |pushpayload|
-|    |    |    |Abyssul|    |    |RedArrow|
-||||AA|||
+| Project leader | API Developer | Administrator | Moderator | Developer |
+|---|---|---|---|---|---|
+|Necronomicon|Ferox|Aiksu|DeniMM|abra_joe|
+|    |    |    |Eddarak|MonsterMMORPG|
+|    |    |    |Janney|simplyphp|
+|    |    |    |Mars|streppel|
+|    |    |    |Sculptured|    |
+|    |    |    |recon|    |
+|    |    |    |Sven|    |
+|    |    |    |-=!Wcid|    |
+|    |    |    |! Kisaragi !|    |
