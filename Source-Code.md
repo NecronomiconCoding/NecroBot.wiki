@@ -41,13 +41,13 @@ Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkI
 
      ```JSON
 {
-  "AuthType": "google",
-  "GoogleRefreshToken": null,
-  "PtcUsername": null,
-  "PtcPassword": null,
-  "GoogleUsername": "ReachForTheSkies@gmail.com",
-  "GooglePassword": "howdyhowdyhowdy"
-}
+   "AuthType": "google",
+   "GoogleUsername": "youremail@gmail.com",
+   "GooglePassword": "yourgooglepassword",
+   "GoogleRefreshToken": null,
+   "PtcUsername": null,
+   "PtcPassword": null
+ }
 ```
 
 7. Save the auth.json file
