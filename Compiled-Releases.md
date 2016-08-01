@@ -59,7 +59,6 @@ For PTC
 11. Enjoy!
 
 ## Changing the Location of the Bot
-1. Get a new latitude and longitude.
-2. If your Bot is running, close it.
-3. Change the value of `DefaultLatitude` and `DefaultLongitude` in your `Config/config.json` file
-4. Run the bot
+1. If your Bot is running, close it.
+2. Change the value of `DefaultLatitude` and `DefaultLongitude` in your `Config/config.json` file.
+3. Run the bot. Done!
