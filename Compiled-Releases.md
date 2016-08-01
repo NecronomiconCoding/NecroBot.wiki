@@ -19,7 +19,7 @@ Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/C
    - If the Google login uses 2-factor authentication, you will be prompted when Necrobot attempts to login.
  * For PTC logins, use `PTCUsername` and `PTCPassword`. Make sure to keep the quotations " " in front and at the end.
 
-     ```JSON
+For google   ```JSON
 {
   "AuthType": "google",
   "GoogleRefreshToken": null,
@@ -27,6 +27,17 @@ Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/C
   "PtcPassword": null,
   "GoogleUsername": "ReachForTheSkies@gmail.com",
   "GooglePassword": "howdyhowdyhowdy"
+}
+```
+
+For ptc   ```JSON
+{
+  "AuthType": "ptc",
+  "GoogleRefreshToken": null,
+  "PtcUsername": "ReachForTheSkies@gmail.com",
+  "PtcPassword": "howdyhowdyhowdy,
+  "GoogleUsername": null,
+  "GooglePassword": "
 }
 ```
 
