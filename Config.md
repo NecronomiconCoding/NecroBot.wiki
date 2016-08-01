@@ -88,6 +88,10 @@ Any Pokemon above this threshold in CP could be randomly selected to be leveled 
 NOTE: Only if`AutomaticallyLevelUpPokemon ` is set to `true` and `LevelUpByCPorIV` is set to `iv`
 Any Pokemon above this threshold in IV could be randomly selected to be leveled up by one step.
 
+### GetMinStarDustForLevelUp (value)
+NOTE: Only if`AutomaticallyLevelUpPokemon ` is set to `true`
+This option specifies how much stardust is collected before upgrading.
+
 ## Transferring
 ### Executes based on the [scheduled interval](#scheduled-intervals)
 #### PrioritizeIVOverCP (Value)
