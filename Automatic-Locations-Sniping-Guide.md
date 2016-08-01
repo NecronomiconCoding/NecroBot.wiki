@@ -21,12 +21,13 @@ With this setup, Necrobot will rely on a seperate location feeder service instea
 5. Edit `DiscordUser` (Your email address) and `DiscordPassword` with user credentials of a Discord account
  * NOTE: The feeder service is only going to search for channels that the Discord account has previously joined. If the account is new, it will not search any servers.
  * The feeder service does support multiple servers and multiple channels.
-6. Add `90_plus_iv` and `coordsbots` (for the NecroBot Discord server) entries such that it looks like below:
+6. Add `90_plus_iv`, '100_iv' and `sniping` (for the NecroBot Discord server) entries such that it looks like below:
 
     ```JSON 
   "ServerChannels": [
     "90_plus_iv",
-    "coordsbots"
+    "100_iv",
+    "sniping",
   ],
 ```
 7. Close and save config.json
@@ -40,7 +41,7 @@ With this setup, Necrobot will rely on a seperate location feeder service instea
 
     ```JSON
   "SnipeAtPokestops": true,
-  "SnipeIgnoreUnknownIv": true,
+  "SnipeIgnoreUnknownIv": false,
   "SnipeLocationServer": "localhost",
   "SnipeLocationServerPort": 16969,
   "UseSnipeLocationServer": true,
