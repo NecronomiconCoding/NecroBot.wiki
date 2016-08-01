@@ -10,7 +10,7 @@ Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkI
 
 #### Source code as zip-files
 1. Get the current source code from [Code](https://github.com/NecronomiconCoding/NecroBot/archive/master.zip).
-2. Get the current version of the RocketAPI we use from [RocketAPI](https://github.com/FeroxRev/Pokemon-Go-Rocket-API/archive/master.zip)
+2. Get the current version of the RocketAPI we use from [RocketAPI](https://github.com/NecronomiconCoding/NecroBot-Rocket-API.git)
 3. Unzip the source code for NecroBot
 4. Unzip the RocketAPI so the folder structure matches `NecroBot\FeroxRev\PokemonGo.RocketAPI\`
 	
