@@ -8,8 +8,8 @@
 |    |    |    |Eddarak|simplyphp|
 |    |    |    |Janney|streppel|
 |    |    |    |Mars|dddblix|
-|    |    |    |Sculptured|dddblix|
-|    |    |    |recon|Chan|
+|    |    |    |Sculptured|Chan|
+|    |    |    |recon|    |
 |    |    |    |Sven|5andr0    |
 |    |    |    |Wcid|    |
 |    |    |    |! Kisaragi !|    |
