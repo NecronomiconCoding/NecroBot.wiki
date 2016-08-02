@@ -324,7 +324,7 @@ Set to `ptc` for Pokemon Trainer Club
 Depreciated value not used anymore.
 
 #### GoogleUsername (Value)
-Google account username used when `AuthType` is set to `google`, username must be between quotes.
+Google account username used when `AuthType` is set to `google`, username must be between quotes.  
 NOTE: Educational Google Accounts are currently not handled/supported by GPSOAuth.
 
 #### GooglePassword
