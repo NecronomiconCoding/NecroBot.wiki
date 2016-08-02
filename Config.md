@@ -250,6 +250,9 @@ Defines the specific port Necrobot should connect to for the `SnipeLocationServe
 #### UseTransferIvForSnipe (Value)
 When `UseTransferIvForSnipe` is set to `true`, Necrobot will use the the global `KeepMinIvPercentage` value and `PokemonTransferFilter` list to determine if it should attempt to snipe a Pokemon.
 
+#### UseSnipeOnlineLocationServer (Value)
+Toggle to use an online feeder service that NecroBot can use to dynamically populate potential sniping locations.
+
 
 ## Recycling/Items
 #### Executes based on the [scheduled interval](#scheduled-intervals)
