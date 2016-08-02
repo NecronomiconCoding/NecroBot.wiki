@@ -5,11 +5,13 @@
 | Project leader | API Developer | Administrator | Moderator | Developer |
 |---|---|---|---|---|---|
 |Necronomicon|Ferox|Aiksu|DeniMM|abra_joe|
-|    |    |    |Eddarak|MonsterMMORPG|
-|    |    |    |Janney|simplyphp|
-|    |    |    |Mars|streppel|
+|    |    |    |Eddarak|simplyphp|
+|    |    |    |Janney|streppel|
+|    |    |    |Mars|dddblix|
 |    |    |    |Sculptured|dddblix|
 |    |    |    |recon|Chan|
-|    |    |    |Sven|    |
-|    |    |    |-=!Wcid|    |
+|    |    |    |Sven|5andr0    |
+|    |    |    |Wcid|    |
 |    |    |    |! Kisaragi !|    |
+|    |    |    |nfettinger|    |
+|    |    |    |    |    |
