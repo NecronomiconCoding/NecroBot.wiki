@@ -334,3 +334,5 @@ Pokemon Trainer Club username used when `AuthType` is set to `ptc`
 
 #### PtcPassword (Value)
 Pokemon Trainer Club username used when `AuthType` is set to `ptc`
+
+NOTE: Educational Google Accounts are currently not handled/supported by GPSOAuth.
