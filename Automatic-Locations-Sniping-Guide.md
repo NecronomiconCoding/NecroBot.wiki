@@ -13,7 +13,7 @@ With this setup, Necrobot will rely on a seperate location feeder service instea
 ###Configuration
 
 ####PokeFeeder Setup
-1. Download the [newest PokeFeeder release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
+1. Download the [newest PokeFeeder release](https://github.com/5andr0/PogoLocationFeeder/releases)
 2. Unzip the PokeFeeder release
 3. Execute `PogoLocationFeeder.exe`
  * On first execution, it will immediately close and create a config.json file
