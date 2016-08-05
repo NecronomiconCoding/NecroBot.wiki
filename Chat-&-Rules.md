@@ -3,6 +3,7 @@
 Chatting about this Repository can be done on our Discord: [https://discord.gg/VXKxNFr](https://discord.gg/VXKxNFr)
 
 Read the #announcements channel before posting any questions.
+
 Please keep your conversations in the designated channels.
 
 # Talking about other bots
