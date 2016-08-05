@@ -8,6 +8,8 @@ Please keep your conversations in the designated channels.
 
 Talking/chatting about other bots can be done on [Reddit](https://www.reddit.com/r/pogobots/), the Discord channel is meant for Necrobot.
 
+As always, read the #announcements channel before posting any questions.
+
 ***
 ### Rules
 1. Do not argue with ranks, this means anyone who has a rank higher than Donator.
