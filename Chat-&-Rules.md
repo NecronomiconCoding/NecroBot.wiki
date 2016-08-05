@@ -2,13 +2,12 @@
 
 Chatting about this Repository can be done on our Discord: [https://discord.gg/VXKxNFr](https://discord.gg/VXKxNFr)
 
+Read the #announcements channel before posting any questions.
 Please keep your conversations in the designated channels.
 
 # Talking about other bots
 
 Talking/chatting about other bots can be done on [Reddit](https://www.reddit.com/r/pogobots/), the Discord channel is meant for Necrobot.
-
-As always, read the #announcements channel before posting any questions.
 
 ***
 ### Rules
