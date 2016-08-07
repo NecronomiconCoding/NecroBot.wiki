@@ -1,5 +1,6 @@
 ## Partners
 #### [Pokemon Go Botting on reddit](https://www.reddit.com/r/pokemongobotting/)
+#### [Mew's Coordinates Channel](https://discordapp.com/invite/sTQBGpm)
 #### [100 IV Discord Club](https://discord.gg/5zGpNY3)
 
 
