@@ -317,7 +317,6 @@ Port used by NecroBot for potential GUI implementations. Should not be modified.
 
 #### DeviceID (Value)
 Android: Settings --> About Phone -> Info
-
 iOS: Settings -> General -> About
 
 # Auth.json
