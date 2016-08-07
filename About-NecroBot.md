@@ -4,12 +4,12 @@
 
 | Project leader | API Developer | Administrator | Moderator | Developer |
 |---|---|---|---|---|---|
-|Necronomicon|Ferox|Aiksu|DeniMM|abra_joe|
-|    |    |    |Eddarak|simplyphp|
-|    |    |    |Janney|streppel|
-|    |    |    |Mars|dddblix|
-|    |    |    |Sculptured|Chan|
-|    |    |    |recon|5andr0|
+|Necronomicon|Ferox|Aiksu|DeniMM|GrimmGringo|
+|    |    |    |Eddarak|dddblix|
+|    |    |    |Janney|5andr0|
+|    |    |    |Mars|Jurann|
+|    |    |    |Sculptured||
+|    |    |    |recon||
 |    |    |    |Sven|    |
 |    |    |    |Wcid|    |
 |    |    |    |! Kisaragi !|    |
