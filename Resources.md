@@ -1,5 +1,7 @@
 ## Partners
 #### [Pokemon Go Botting on reddit](https://www.reddit.com/r/pokemongobotting/)
+#### [100 IV Discord Club](https://discord.gg/5zGpNY3)
+
 
 ## Pokemon GO Server Status
 #### [IsPokemonGODownOrNot](http://ispokemongodownornot.com/)
