@@ -1,3 +1,6 @@
+## Partners
+#### [Pokemon Go Botting on reddit](https://www.reddit.com/r/pokemongobotting/)
+
 ## Pokemon GO Server Status
 #### [IsPokemonGODownOrNot](http://ispokemongodownornot.com/)
 #### [Jooas PokemonGo Server Status] (https://go.jooas.com/)
