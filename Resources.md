@@ -10,4 +10,4 @@
 List of user-submitted GPX files to be used with Necro-bot as well as common farming locations
 
 ## Configs
-#### [Chinese Translated NecroBot](https://kejun.tk/pmgobot/)
+#### [Chinese Translated NecroBot Wiki](https://kejun.tk/pmgobot/)
