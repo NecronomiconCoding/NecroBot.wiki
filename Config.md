@@ -315,6 +315,10 @@ Translation code for Necrobot. Supported values can be found in the config/trans
 #### WebSocketPort (Value)
 Port used by NecroBot for potential GUI implementations. Should not be modified.
 
+### DeviceID (Value)
+Android: Settings --> About Phone -> Info
+iOS: Settings -> General -> About
+
 # Auth.json
 #### AuthType (Value)
 Set to `google` for Google
@@ -327,7 +331,7 @@ Depreciated value not used anymore.
 Google account username used when `AuthType` is set to `google`, username must be between quotes.  
 NOTE: Educational Google Accounts are currently not handled/supported by GPSOAuth.
 
-#### GooglePassword
+#### GooglePassword (Value)
 Google account password used when `AuthType` is set to `google`, password must be between quotes.
 
 #### PtcUsername (Value)
