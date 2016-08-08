@@ -2,7 +2,7 @@
 
 ## Team members
 
-| Project leader | API Developer | Administrator | Moderator | Helper | Developer |
+| Project leader | API Developer | Administrator | Moderator | Helper     | Developer |
 |---|---|---|---|---|---|
 |Necronomicon|Ferox|Aiksu|DeniMM|hanibal chew|GrimmGringo|
 |    |    |    |Eddarak|Kjewn|dddblix|
