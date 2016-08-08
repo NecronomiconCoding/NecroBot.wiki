@@ -4,14 +4,14 @@
 
 | Project leader | API Developer | Administrator | Moderator | Helper | Developer |
 |---|---|---|---|---|---|
-|Necronomicon|Ferox|Aiksu|DeniMM||GrimmGringo|
-|    |    |    |Eddarak||dddblix|
-|    |    |    |Janney||5andr0|
-|    |    |    |Mars||Jurann|
-|    |    |    |Sculptured|||
-|    |    |    |recon|||
+|Necronomicon|Ferox|Aiksu|DeniMM|hanibal chew|GrimmGringo|
+|    |    |    |Eddarak|Kjewn|dddblix|
+|    |    |    |Janney|oscar|5andr0|
+|    |    |    |Mars|Raider|Jurann|
+|    |    |    |Sculptured|wasabi|Kevin|
+|    |    |    |recon|ƈɛɖ||
 |    |    |    |Sven|    ||
 |    |    |    |Wcid|    ||
 |    |    |    |! Kisaragi !|    |
 |    |    |    |nfettinger|    |
-|    |    |    |    |    |
+|    |    |    |Silverarrows1986    |    |
