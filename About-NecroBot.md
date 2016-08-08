@@ -2,16 +2,16 @@
 
 ## Team members
 
-| Project leader | API Developer | Administrator | Moderator | Helper     | Developer |
+| Project leader | API Developer | Administrator | Super Moderator | Moderator | Helper     | Developer |
 |---|---|---|---|---|---|
 |Necronomicon|Ferox|Aiksu|DeniMM|hanibal chew|GrimmGringo|
-|    |    |    |Eddarak|Kjewn|dddblix|
-|    |    |    |Janney|oscar|5andr0|
-|    |    |    |Mars|Raider|Jurann|
-|    |    |    |Sculptured|wasabi|Kevin|
-|    |    |    |recon|ƈɛɖ||
-|    |    |    |Sven|    PlayBoz||
-|    |    |    |Wcid|  wesley  ||
-|    |    |    |! Kisaragi !|  NorwegianVikings  |
-|    |    |    |nfettinger|    |
-|    |    |    |Silverarrows1986    |    |
+|    |    |    |Mars|Eddarak|Kjewn|dddblix|
+|    |    |    |nfettinger|Janney|oscar|5andr0|
+|    |    |    ||Silverarrows1986|Raider|Jurann|
+|    |    |    ||Sculptured|wasabi|Kevin|
+|    |    |    ||recon|ƈɛɖ||
+|    |    |    ||Sven|    PlayBoz||
+|    |    |    ||Wcid|  wesley  ||
+|    |    |    ||! Kisaragi !|  NorwegianVikings  |
+|    |    |    |||    |
+|    |    |    ||    |    |
