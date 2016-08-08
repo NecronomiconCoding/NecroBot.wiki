@@ -1,5 +1,10 @@
 # Welcome to the NecroBot wiki!
-[![](http://i.imgur.com/NwUlZC3.png)](http://necrobot.io/)
+<p align="center">
+  <a href="http://necrobot.io">
+    <img alt="Logo" src="http://necrobot.io/img/typotype-transparent.png" width="600">
+  </a>
+</p>
+
 ## Sitemap
 * [Official Website] (http://necrobot.io/)
 * [Home](https://github.com/NecronomiconCoding/NecroBot/wiki)
