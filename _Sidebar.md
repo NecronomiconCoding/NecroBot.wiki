@@ -17,6 +17,7 @@
  * [Sniping Setup](https://github.com/NecronomiconCoding/NecroBot/wiki/Sniping-Setup)
    - [Manual Locations](https://github.com/NecronomiconCoding/NecroBot/wiki/Manual-Locations-Sniping-Guide)
     - [Automatic Locations](https://github.com/NecronomiconCoding/NecroBot/wiki/Automatic-Locations-Sniping-Guide)
+ * [Using your own DeviceInfo](https://github.com/NecronomiconCoding/NecroBot/wiki/Device-Setup)
 * [Config](https://github.com/NecronomiconCoding/NecroBot/wiki/Config)
 * [Resources](https://github.com/NecronomiconCoding/NecroBot/wiki/Resources)
 * [Todo](https://github.com/NecronomiconCoding/NecroBot/wiki/Todo)
