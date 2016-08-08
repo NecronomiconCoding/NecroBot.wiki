@@ -10,8 +10,8 @@
 |    |    |    |Mars|Raider|Jurann|
 |    |    |    |Sculptured|wasabi|Kevin|
 |    |    |    |recon|ƈɛɖ||
-|    |    |    |Sven|    ||
-|    |    |    |Wcid|    ||
-|    |    |    |! Kisaragi !|    |
+|    |    |    |Sven|    PlayBoz||
+|    |    |    |Wcid|  wesley  ||
+|    |    |    |! Kisaragi !|  NorwegianVikings  |
 |    |    |    |nfettinger|    |
 |    |    |    |Silverarrows1986    |    |
