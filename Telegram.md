@@ -1,20 +1,26 @@
-# Telegram integration with Necrobot
- 
-## Telegram Setup
-IN ORDER TO USE THIS BOT, YOU WILL NEED THE TELEGRAM APP AND A TELEGRAM ACCOUNT
- 
-1. In the config, set 'UseTelegramAPI' to 'false'
-2. Go to [web.telegram.org](http://web.telegram.org) and sign in.
-3. Search for "BotFather" and add it on Telegram.
-4. Type '/newbot'.
-5. Name your bot and then create a username for your bot. **Your username must end with _bot**.
-6. You should recieve a "HTTP API Code" from BotFather. Copy this code and Change the 'TelegramAPIKey' in config from 'null' to your generated key, **in double quotes**.
-7. Add your new bot using the link telegram.me/*inputted_username_bot*. A link to this will be sent along with the API Code
-8. Send the below messages to get information via Necrobot.
- 
-## Telegram Bot Commands
-'/top' - Shows your top Pokemon.  
-'/all' - Shows all of your Pokemon.  
-'/profile' - Shows your profile.  
-'/loc' - Shows your location (in the bot).  
-'/items' - Shows your items. 
+### Setting up Telegram
+added with v0.7.7
+
+0. Install Telegram on PC or on your Phone.
+1. Open Telegram.
+2. Search for the User "BotFather".
+3. Type "/newbot"
+4. Give your Bot a name
+5. Now you need to give your bot an Username it must end with "bot" like "NecroBot" or "NecroBot_bot"
+6. Now you get an HTTP API Key you have to Post it in the config.json like this
+   `"TelegramAPIKey": "814724029:AAEzXSaQZSvSHG8OtK64wIXX2pVpX2PxMg0",`
+7. Set "UseTelegramAPI" to true, it should look like this: `"UseTelegramAPI": true,`
+8. Have fun with your BOT.
+
+### Available Commands:
+ * /top <amount> - Shows your top Pokemons. 
+ * /all - Shows all of your Pokemons. 
+ * /profile - Shows your profile. 
+ * /loc - Shows your bot's location. 
+ * /items - Shows your items.
+
+### Image Tutorial:
+![](https://vgy.me/sBXGw0.png)
+![](https://vgy.me/hSOf6T.png)
+![](https://vgy.me/dfbGoJ.png)
+![](https://vgy.me/mtp91u.png)
