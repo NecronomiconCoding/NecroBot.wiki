@@ -257,6 +257,12 @@ Toggle to use an online feeder service that NecroBot can use to dynamically popu
 ## Recycling/Items
 #### Executes based on the [scheduled interval](#scheduled-intervals)
 
+#### RandomizeRecycle 
+Enable recycling of items at a more random time and number.
+
+#### RandomizeRecycle
+How random do you want to make recycling. Currently, this can recycle more items than desired, so don't set it too big.
+
 #### UseEggIncubators (Value)
 Automatically incubates eggs in order that they are listed in the inventory when the bot first runs.
 
