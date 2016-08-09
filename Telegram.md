@@ -1,5 +1,6 @@
 ### Setting up Telegram
 v0.7.7
+updated v0.8.2
 
 0. Install Telegram on PC or on your Phone.
 1. Open Telegram.
@@ -18,6 +19,7 @@ v0.7.7
  * /profile - Shows your profile. 
  * /loc - Shows your bot's location. 
  * /items - Shows your items.
+ * /pokedex - Shows your pokedex.
 
 ### Image Tutorial:
 ![](https://vgy.me/sBXGw0.png)
