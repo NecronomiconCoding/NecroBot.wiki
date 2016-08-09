@@ -5,7 +5,7 @@
 | Project leader | API Developer | Administrator | Moderator | Moderator | Developer |
 |---|---|---|---|---|---|
 |Necronomicon|Ferox|Aiksu|DeniMM|hanibal chew|GrimmGringo|
-|    |    |    |Mars|Eddarak|Kjewn|dddblix|
+|    |    |    |Mars|Eddarak|Kjewn||dddblix|
 |    |    |    |nfettinger|Janney|oscar|5andr0|
 |    |    |    |Silverarrows1986|Raider|Jurann|
 |    |    |    |Sculptured|wasabi|Kevin|
