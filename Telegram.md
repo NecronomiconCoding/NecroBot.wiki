@@ -1,5 +1,5 @@
 ### Setting up Telegram
-added with v0.7.7
+v0.7.7
 
 0. Install Telegram on PC or on your Phone.
 1. Open Telegram.
@@ -24,3 +24,5 @@ added with v0.7.7
 ![](https://vgy.me/hSOf6T.png)
 ![](https://vgy.me/dfbGoJ.png)
 ![](https://vgy.me/mtp91u.png)
+
+via @MineMalox
