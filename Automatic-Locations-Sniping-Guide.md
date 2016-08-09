@@ -28,9 +28,9 @@ With this setup, Necrobot will rely on a seperate location feeder service instea
   "SnipeLocationServer": "localhost",
   "SnipeLocationServerPort": 16969,
   "UseSnipeLocationServer": true,
-  "GetSniperInfoFromPokezz": true,
-  "GetOnlyVerifiedSniperInfoFromPokezz": true,
-  "GetSniperInfoFromPokeSnipers": true,
+  "GetSniperInfoFromPokezz": false,
+  "GetOnlyVerifiedSniperInfoFromPokezz": false,
+  "GetSniperInfoFromPokeSnipers": false,
 ```
 3. Run Necrobot
 4. Pogofeeder should give you a new notification about a connection.
