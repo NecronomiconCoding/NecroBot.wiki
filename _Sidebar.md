@@ -19,5 +19,6 @@
   * [Manual Locations](https://github.com/NecronomiconCoding/NecroBot/wiki/Manual-Locations-Sniping-Guide)
   * [Automatic Locations](https://github.com/NecronomiconCoding/NecroBot/wiki/Automatic-Locations-Sniping-Guide)
 * [Config](https://github.com/NecronomiconCoding/NecroBot/wiki/Config)
+* [Telegram](https://github.com/NecronomiconCoding/Necrobot/wiki/Telegram)
 * [Resources](https://github.com/NecronomiconCoding/NecroBot/wiki/Resources)
 * [Todo](https://github.com/NecronomiconCoding/NecroBot/wiki/Todo)
