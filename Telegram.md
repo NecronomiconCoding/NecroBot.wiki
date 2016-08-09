@@ -14,8 +14,8 @@ IN ORDER TO USE THIS BOT, YOU WILL NEED THE TELEGRAM APP AND A TELEGRAM ACCOUNT
 9. Send the below messages to get information via Necrobot.
  
 ## Telegram Bot Commands
-'/top' - Shows your top Pokemon.
-'/all' - Shows all of your Pokemon.
-'/profile' - Shows your profile.
-'/loc' - Shows your location (in the bot).
-'/items' - Shows your items.
++'/top' - Shows your top Pokemon.
++'/all' - Shows all of your Pokemon.
++'/profile' - Shows your profile.
++'/loc' - Shows your location (in the bot).
++'/items' - Shows your items.
