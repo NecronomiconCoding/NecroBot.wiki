@@ -4,7 +4,7 @@
 IN ORDER TO USE THIS BOT, YOU WILL NEED THE TELEGRAM APP AND A TELEGRAM ACCOUNT
  
 1. In the config, set 'UseTelegramAPI' to 'false'
-2. Go to [web.telegram.org](web.telegram.org) and sign in.
+2. Go to [http://web.telegram.org](web.telegram.org) and sign in.
 3. Search for "BotFather" and add it on Telegram.
 4. Type '/newbot'.
 5. Name your bot and then create a username for your bot. **Your username must end with _bot**.
