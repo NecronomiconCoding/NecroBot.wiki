@@ -25,6 +25,7 @@
     - [Automatic Locations](https://github.com/NecronomiconCoding/NecroBot/wiki/Automatic-Locations-Sniping-Guide)
 * [Config](https://github.com/NecronomiconCoding/NecroBot/wiki/Config)
 * [Resources](https://github.com/NecronomiconCoding/NecroBot/wiki/Resources)
+* [Telegram](https://github.com/NecronomiconCoding/Necrobot/wiki/Telegram)
 * [Todo](https://github.com/NecronomiconCoding/NecroBot/wiki/Todo)
 
 ## License
