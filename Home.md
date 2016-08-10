@@ -28,8 +28,8 @@
 * [Telegram](https://github.com/NecronomiconCoding/Necrobot/wiki/Telegram)
 * [Resources](https://github.com/NecronomiconCoding/NecroBot/wiki/Resources)
 * [Todo](https://github.com/NecronomiconCoding/NecroBot/wiki/Todo)
-## License
-    This Project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3) 
+
+## License This Project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3) 
 
 You can find all necessary Information [here](https://github.com/NecronomiconCoding/Pokemon-Go-Bot/blob/master/LICENSE.md).
 
