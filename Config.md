@@ -152,6 +152,9 @@ Therefore, if you have an entry in `PokemonTransferFilter` like below:
 
 then NecroBot will transfer any Pinsirs that are below 500 CP and below 70% IV while keeping 2 duplicates. 
 
+#### TransferWeakPokemon (Value)
+Transfer Pokemon that do not meet your minimum CP, IV, or Level values, depending on your configured priorities.
+
 ## Catching
 #### UsePokemonToNotCatchFilter (Value)
 When `UsePokemonToNotCatchFilter` is set to `true`, any Pokemon listed in the `PokemonsToIgnore` list will be skipped when determining what Pokemon to catch.
