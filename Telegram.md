@@ -11,7 +11,8 @@ updated v0.8.2
 6. Now you get an HTTP API Key you have to Post it in the config.json like this
    `"TelegramAPIKey": "814724029:AAEzXSaQZSvSHG8OtK64wIXX2pVpX2PxMg0",`
 7. Set "UseTelegramAPI" to true, it should look like this: `"UseTelegramAPI": true,`
-8. Have fun with your BOT.
+8. **RESTART NECROBOT** A restart is required in order for the changes to take effect.
+9. Have fun with your BOT.
 
 ### Available Commands:
  * /top <amount> - Shows your top Pokemons. 
