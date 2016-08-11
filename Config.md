@@ -37,6 +37,9 @@ Longitude that the bot starts at. Must be between -180 and 180 values
 #### WalkingSpeedInKilometerPerHour
 Obvious walking speed in kilometers per hour
 
+#### DisableHumanWalking
+Teleport to destinations instead of walking. NOT RECOMMENDED for the average user.
+
 #### MaxTravelDistanceInMeters (Value)
 In meters, how far the bot will travel in a radius from the original default location.
 
